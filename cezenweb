@@ -1,0 +1,18 @@
+# Plan: Run Flask Application on Localhost
+
+I will set up the environment and run the Flask application located in [app.py](file:///c:/Users/DELL/Downloads/cezentech_website/app.py).
+
+## Proposed Steps
+
+1.  **Dependency Installation**: Install the required packages (`Flask`, `Werkzeug`) from [requirements.txt](file:///c:/Users/DELL/Downloads/cezentech_website/requirements.txt).
+2.  **Server Execution**: Run the [app.py](file:///c:/Users/DELL/Downloads/cezentech_website/app.py) script using Python.
+3.  **Verification**: Access the application via `http://127.0.0.1:5000` to ensure it is serving the content correctly.
+
+## Verification Plan
+
+### Automated Tests
+- None available in the repository.
+
+### Manual Verification
+- Run `python app.py` and check the terminal output for "Running on http://127.0.0.1:5000".
+- Open a browser and navigate to `http://127.0.0.1:5000`.
