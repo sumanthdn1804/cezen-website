@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Educate | CEZENTECH PVT LTD</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1152d4",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+    <style>
+        body { font-family: "Space Grotesk", sans-serif; }
+        .shining-border {
+            position: relative;
+            background: #1e293b;
+            border-radius: 1rem;
+            z-index: 1;
+            padding: 2px; /* This creates the border thickness */
+            overflow: hidden;
+        }
+        .shining-content {
+            background: #1e293b;
+            display: flex;
+            z-index: 1;
+        }
+        .shining-border::before {
+            content: "";
+            position: absolute;
+            top: -150%; left: -150%; width: 400%; height: 400%;
+            background: conic-gradient(
+                transparent,
+                transparent,
+                #ff00ea,
+                #00d2ff,
+                #00ff42,
+                #ff0000,
+                transparent,
+                transparent
+            );
+            animation: rotate 6s linear infinite;
+            z-index: 0;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        .shining-border:hover::before {
+            opacity: 1;
+        }
+        .card-inner {
+            position: relative;
+            background: #1e293b;
+            border-radius: calc(1rem - 2px);
+            width: 100%;
+            z-index: 2;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .box-3d {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .box-3d:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+    <div class="relative flex min-h-screen flex-col overflow-x-hidden">
+        <header class="flex items-center justify-between whitespace-nowrap border-b border-slate-200 dark:border-slate-800 px-6 py-4 lg:px-20 sticky top-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md z-50">
+            <div class="flex items-center gap-3 text-primary">
+                <img alt="CEZENTECH Logo" class="h-10 w-auto object-contain" src="/static/logo.png"/>
+            </div>
+            <div class="hidden md:flex flex-1 justify-end gap-8 items-center">
+                <nav class="flex items-center gap-8">
+                    <a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors" href="/about">About</a>
+                    <a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors" href="/solutions">Solutions</a>
+                    <a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors" href="/sales-oem">Sales</a>
+                    <a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors" href="/sales-oem">OEM</a>
+                    <a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors" href="/educate">Educate</a>
+                    <a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors" href="/contact">Contact Us</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="flex-1 py-16 px-6 lg:px-20">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-16">
+                    <h1 class="text-4xl lg:text-6xl font-black mb-6 text-white tracking-tight">Cybersecurity <span class="text-primary text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-primary">Glossary</span></h1>
+                    <p class="text-slate-400 text-lg lg:text-xl max-w-2xl mx-auto">Master the essential concepts of digital defense and information security.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- 1. Cybersecurity -->
+                    <div class="shining-border box-3d">
+                        <div class="card-inner">
+                            <h3 class="text-xl font-bold text-white mb-2 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">shield</span> Cybersecurity
+                            </h3>
+                            <p class="text-slate-400 leading-relaxed text-sm">Cybersecurity is the practice of protecting computers, networks, and data from digital attacks or unauthorized access. It helps prevent hackers from stealing information or damaging systems. Cybersecurity uses tools, policies, and monitoring to keep systems safe. It is essential for businesses, governments, and individuals.</p>
+                        </div>
+                    </div>
+
+                    <!-- 2. CIA Triad -->
+                    <div class="shining-border box-3d">
+                        <div class="card-inner">
+                            <h3 class="text-xl font-bold text-white mb-2 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">verified_user</span> CIA Triad
+                            </h3>
+                            <p class="text-slate-400 leading-relaxed text-sm">CIA (Confidentiality, Integrity, Availability) is the basic principle of information security. Confidentiality ensures that only authorized people can access data. Integrity means data remains accurate and cannot be altered by unauthorized users. Availability ensures systems and information are accessible whenever needed.</p>
+                        </div>
+                    </div>
+
+                    <!-- 3. Phishing -->
+                    <div class="shining-border box-3d">
+                        <div class="card-inner">
+                            <h3 class="text-xl font-bold text-white mb-2 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">alternate_email</span> Phishing
+                            </h3>
+                            <p class="text-slate-400 leading-relaxed text-sm">Phishing is a cyber attack where attackers send fake emails, messages, or websites to trick people into revealing sensitive information. This may include passwords, bank details, or personal data. These messages often look like they come from trusted organizations. Users should always verify links and email senders.</p>
+                        </div>
+                    </div>
+
+                    <!-- 4. Malware -->
+                    <div class="shining-border box-3d">
+                        <div class="card-inner">
+                            <h3 class="text-xl font-bold text-white mb-2 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">bug_report</span> Malware
+                            </h3>
+                            <p class="text-slate-400 leading-relaxed text-sm">Malware stands for malicious software designed to harm computers or steal information. Examples include viruses, spyware, and trojans. Malware can enter a system through unsafe downloads, infected emails, or compromised websites. Good security software helps detect and remove malware.</p>
+                        </div>
+                    </div>
+
+                    <!-- 5. Ransomware -->
+                    <div class="shining-border box-3d">
+                        <div class="card-inner">
+                            <h3 class="text-xl font-bold text-white mb-2 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">lock</span> Ransomware
+                            </h3>
+                            <p class="text-slate-400 leading-relaxed text-sm">Ransomware is a type of malware that locks or encrypts files and demands payment to restore access. Attackers usually ask for money in cryptocurrency. If organizations do not have backups, they may lose critical data. Regular backups and security monitoring help prevent ransomware damage.</p>
+                        </div>
+                    </div>
+
+                    <!-- 6. Firewall -->
+                    <div class="shining-border box-3d">
+                        <div class="card-inner">
+                            <h3 class="text-xl font-bold text-white mb-2 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">wall</span> Firewall
+                            </h3>
+                            <p class="text-slate-400 leading-relaxed text-sm">A firewall is a security system that monitors and controls incoming and outgoing network traffic. It acts like a digital barrier between trusted internal networks and external threats. Firewalls block suspicious connections and allow only safe communication. They are an important part of network security.</p>
+                        </div>
+                    </div>
+
+                    <!-- 7. Data Backup -->
+                    <div class="shining-border box-3d">
+                        <div class="card-inner">
+                            <h3 class="text-xl font-bold text-white mb-2 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">backup</span> Data Backup
+                            </h3>
+                            <p class="text-slate-400 leading-relaxed text-sm">Data backup means creating copies of important data so it can be restored if lost or damaged. Backups protect against cyber attacks, hardware failures, and accidental deletions. Organizations often store backups in secure locations or cloud storage. Regular backups ensure business continuity.</p>
+                        </div>
+                    </div>
+
+                    <!-- 8. Social Engineering -->
+                    <div class="shining-border box-3d">
+                        <div class="card-inner">
+                            <h3 class="text-xl font-bold text-white mb-2 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">psychology</span> Social Engineering
+                            </h3>
+                            <p class="text-slate-400 leading-relaxed text-sm">Social engineering is a technique where attackers manipulate people into revealing confidential information. Instead of hacking systems directly, they trick individuals through phone calls, emails, or messages. Attackers may pretend to be employees, technicians, or trusted contacts. Awareness and verification help prevent such attacks.</p>
+                        </div>
+                    </div>
+
+                    <!-- 9. Security Patches -->
+                    <div class="shining-border box-3d">
+                        <div class="card-inner">
+                            <h3 class="text-xl font-bold text-white mb-2 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">system_update</span> Security Patches
+                            </h3>
+                            <p class="text-slate-400 leading-relaxed text-sm">Security patches are updates released by software companies to fix vulnerabilities in applications or operating systems. These patches close security gaps that attackers might exploit. Installing updates regularly keeps systems protected from known threats. Ignoring updates can leave systems exposed.</p>
+                        </div>
+                    </div>
+
+                    <!-- 10. Cloud Security -->
+                    <div class="shining-border box-3d">
+                        <div class="card-inner">
+                            <h3 class="text-xl font-bold text-white mb-2 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">cloud</span> Cloud Security
+                            </h3>
+                            <p class="text-slate-400 leading-relaxed text-sm">Cloud security protects data, applications, and services stored in cloud platforms. It involves access control, encryption, monitoring, and threat detection. Cloud security ensures that sensitive information remains safe even when stored on remote servers. It is essential for organizations using cloud technologies.</p>
+                        </div>
+                    </div>
+
+                    <!-- 11. Endpoints -->
+                    <div class="shining-border box-3d">
+                        <div class="card-inner">
+                            <h3 class="text-xl font-bold text-white mb-2 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">devices</span> Endpoints
+                            </h3>
+                            <p class="text-slate-400 leading-relaxed text-sm">Endpoints are devices connected to a network such as laptops, desktops, mobile phones, and servers. These devices can become entry points for cyber attacks if not properly protected. Endpoint security tools monitor and protect these devices. Keeping endpoints secure helps protect the entire network.</p>
+                        </div>
+                    </div>
+
+                    <!-- 12. Vulnerability -->
+                    <div class="shining-border box-3d">
+                        <div class="card-inner">
+                            <h3 class="text-xl font-bold text-white mb-2 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">warning</span> Vulnerability
+                            </h3>
+                            <p class="text-slate-400 leading-relaxed text-sm">A vulnerability is a weakness in software, hardware, or system configuration that attackers can exploit. Vulnerabilities may exist due to coding errors, outdated software, or poor security practices. Regular security assessments help identify and fix vulnerabilities before attackers use them.</p>
+                        </div>
+                    </div>
+
+                    <!-- 13. Password Security -->
+                    <div class="shining-border box-3d">
+                        <div class="card-inner">
+                            <h3 class="text-xl font-bold text-white mb-2 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">password</span> Password Security
+                            </h3>
+                            <p class="text-slate-400 leading-relaxed text-sm">Password security involves creating strong and unique passwords to protect accounts and systems. Weak or reused passwords can easily be guessed or cracked by attackers. Using long passwords, password managers, and multi-factor authentication improves security. Regular password updates also help reduce risks.</p>
+                        </div>
+                    </div>
+
+                    <!-- 14. Configuration Issues -->
+                    <div class="shining-border box-3d">
+                        <div class="card-inner">
+                            <h3 class="text-xl font-bold text-white mb-2 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">settings</span> Configuration Issues
+                            </h3>
+                            <p class="text-slate-400 leading-relaxed text-sm">Configuration issues occur when systems or software are not set up securely. Incorrect settings can accidentally expose sensitive data or allow unauthorized access. Proper system configuration ensures that security policies are correctly applied. Regular audits help detect misconfigurations.</p>
+                        </div>
+                    </div>
+
+                    <!-- 15. Identity Theft -->
+                    <div class="shining-border box-3d">
+                        <div class="card-inner">
+                            <h3 class="text-xl font-bold text-white mb-2 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">person_search</span> Identity Theft
+                            </h3>
+                            <p class="text-slate-400 leading-relaxed text-sm">Identity theft happens when attackers steal personal information such as names, ID numbers, or financial details. They may use this information to commit fraud or access accounts. Protecting personal data and monitoring accounts helps reduce this risk. Cybersecurity measures help prevent identity theft.</p>
+                        </div>
+                    </div>
+
+                    <!-- 16. EDR -->
+                    <div class="shining-border box-3d">
+                        <div class="card-inner">
+                            <h3 class="text-xl font-bold text-white mb-2 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">radar</span> EDR
+                            </h3>
+                            <p class="text-slate-400 leading-relaxed text-sm">EDR (Endpoint Detection and Response) is a cybersecurity solution that continuously monitors endpoint devices for suspicious activities. It helps detect advanced threats and respond quickly to security incidents. EDR tools provide real-time visibility into endpoint behavior. This allows security teams to investigate and stop attacks early.</p>
+                        </div>
+                    </div>
+
+                    <!-- 17. XDR -->
+                    <div class="shining-border box-3d">
+                        <div class="card-inner">
+                            <h3 class="text-xl font-bold text-white mb-2 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">security_update_good</span> XDR
+                            </h3>
+                            <p class="text-slate-400 leading-relaxed text-sm">XDR (Extended Detection and Response) is an advanced security platform that collects and analyzes security data from multiple systems such as endpoints, networks, and servers. It helps detect complex cyber attacks that might go unnoticed by individual tools. XDR provides a unified view of threats across the organization. This improves faster and more accurate threat response.</p>
+                        </div>
+                    </div>
+
+                    <!-- 18. SIEM Tool -->
+                    <div class="shining-border box-3d">
+                        <div class="card-inner">
+                            <h3 class="text-xl font-bold text-white mb-2 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">query_stats</span> SIEM Tool
+                            </h3>
+                            <p class="text-slate-400 leading-relaxed text-sm">SIEM (Security Information and Event Management) tools collect and analyze security logs from different systems in a network. They help detect unusual activities, potential attacks, and security incidents. Security teams use SIEM platforms to monitor systems in real time. These tools improve visibility and incident response capabilities.</p>
+                        </div>
+                    </div>
+
+                    <!-- 19. SOAR Tool -->
+                    <div class="shining-border box-3d">
+                        <div class="card-inner">
+                            <h3 class="text-xl font-bold text-white mb-2 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">rocket_launch</span> SOAR Tool
+                            </h3>
+                            <p class="text-slate-400 leading-relaxed text-sm">SOAR (Security Orchestration, Automation and Response) tools help security teams automate repetitive security tasks and respond to threats faster. They integrate different security tools and coordinate actions automatically. This reduces manual effort and improves incident response efficiency. SOAR platforms help organizations manage security operations more effectively.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="border-t border-slate-200 dark:border-slate-800 px-6 py-12 lg:px-20 bg-white dark:bg-background-dark">
+            <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="flex items-center gap-3">
+                    <img alt="CEZENTECH Logo" class="h-8 w-auto object-contain" src="/static/logo.png"/>
+                    <span class="text-white font-bold">CEZENTECH</span>
+                </div>
+                <p class="text-slate-500 text-sm">© 2024 CEZENTECH PVT LTD. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
